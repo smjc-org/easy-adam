@@ -62,6 +62,7 @@ dir = %str(~\分析数据\XPT)
 ```sas
 exclude = %str(ae)
 exclude = %str(ae cm)
+exclude = %str(ae, cm, pd)
 ```
 
 ---
