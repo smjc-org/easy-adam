@@ -2,7 +2,7 @@
  * Macro Name:    ads_compare_dir
  * Macro Purpose: 比较两个文件夹下的 analysis datasets
  * Author:        wtwang
- * Version Date:  2026-03-06
+ * Version Date:  2026-12-21
 */
 
 %macro ads_compare_dir(base_dir,
@@ -78,22 +78,22 @@
         create table tmp_result as select * from tmp_map;
         alter table tmp_result
             add sysinfo     num(8),
-                sysinfo_p0 char(50),
-                sysinfo_p1 char(50),
-                sysinfo_p2 char(50),
-                sysinfo_p3 char(50),
-                sysinfo_p4 char(50),
-                sysinfo_p5 char(50),
-                sysinfo_p6 char(50),
-                sysinfo_p7 char(50),
-                sysinfo_p8 char(50),
-                sysinfo_p9 char(50),
-                sysinfo_p10 char(50),
-                sysinfo_p11 char(50),
-                sysinfo_p12 char(50),
-                sysinfo_p13 char(50),
-                sysinfo_p14 char(50),
-                sysinfo_p15 char(50),
+                sysinfo_p0 char(60),
+                sysinfo_p1 char(60),
+                sysinfo_p2 char(60),
+                sysinfo_p3 char(60),
+                sysinfo_p4 char(60),
+                sysinfo_p5 char(60),
+                sysinfo_p6 char(60),
+                sysinfo_p7 char(60),
+                sysinfo_p8 char(60),
+                sysinfo_p9 char(60),
+                sysinfo_p10 char(60),
+                sysinfo_p11 char(60),
+                sysinfo_p12 char(60),
+                sysinfo_p13 char(60),
+                sysinfo_p14 char(60),
+                sysinfo_p15 char(60),
                 result      char(1000),
                 comment     char(200);
         %do i = 1 %to &memname_list_n;
